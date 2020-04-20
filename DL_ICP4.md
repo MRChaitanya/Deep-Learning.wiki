@@ -73,8 +73,7 @@ Load the images and train them and prepare a model for the train and test data a
 Now using the flask library, we can render the index.html file in the browser:
 
  
- ![](https://github.com/MRChaitanya/Deep-Learning/blob/master/DL-ICP4/Index.PNG)
-
+![]( https://github.com/MRChaitanya/Deep-Learning/blob/master/DL-ICP4/Index.PNG)
 ![](https://github.com/MRChaitanya/Deep-Learning/blob/master/DL-ICP4/flask-1.PNG)
 
 ![](https://github.com/MRChaitanya/Deep-Learning/blob/master/DL-ICP4/flask-2.PNG)
